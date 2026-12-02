@@ -1,5 +1,14 @@
 # Nest Direct
 
+> [!WARNING]
+> ## ⚠️ This integration is no longer maintained
+>
+> **Google is retiring the Nest app on January 25, 2027** — the Nest app and [home.nest.com](https://home.nest.com) are shutting down, and all Nest devices are moving to the Google Home app and [home.google.com](https://home.google.com). ([Official announcement](https://support.google.com/googlehome/answer/18959693))
+>
+> This integration depends on the Nest app's undocumented API and on grabbing an `access_token` from `home.nest.com/session`. **That token endpoint is already going away, so existing tokens stop working and new tokens can no longer be obtained.** Expect this integration to stop working entirely once the Nest account is migrated to a Google Account.
+>
+> **Recommended replacement:** the built-in **[Google Home](https://www.home-assistant.io/integrations/google_home)** / [Google Nest](https://www.home-assistant.io/integrations/nest) integrations in Home Assistant, which use the official Smart Device Management API and will keep working after the migration.
+
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![HA Compatibility](https://img.shields.io/badge/HA-2023.3%2B-green)
@@ -28,6 +37,9 @@ A Home Assistant custom integration providing **direct Nest API access**. Uses t
 You need a **Nest account** linked to your Nest devices. No developer account or API key is required.
 
 ### Getting Your Access Token
+
+> [!NOTE]
+> With the Nest app being retired on January 25, 2027, `home.nest.com/session` no longer reliably returns a working token. If the steps below fail for you, that's why — see the deprecation notice at the top of this README.
 
 1. Log in at [home.nest.com](https://home.nest.com) in your browser
 2. In the **same browser**, navigate to [home.nest.com/session](https://home.nest.com/session)
